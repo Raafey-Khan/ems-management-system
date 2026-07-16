@@ -2,6 +2,21 @@
 
 A full-stack Employee Management System with JWT authentication, role-based access control, employee CRUD, organizational hierarchy with circular-reporting protection, and a responsive analytics dashboard with dark mode.
 
+## Live Demo
+
+- **App (Frontend):** https://ems-frontend-app-lemon.vercel.app
+- **API (Backend):** https://ems-backend-api-seven.vercel.app ([health check](https://ems-backend-api-seven.vercel.app/api/health))
+
+| Role | Email | Password |
+|---|---|---|
+| Super Admin | `admin@ems.com` | `Admin@123` |
+| HR Manager | `hr@ems.com` | `Hr@12345` |
+| Employee | `employee@ems.com` | `Employee@123` |
+
+## Screenshots
+
+![Employees page (dark mode) — search, filters, sorting, pagination and CRUD actions](screenshots/employees-dark.png)
+
 ## Tech Stack
 
 | Layer | Technology |
