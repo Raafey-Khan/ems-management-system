@@ -1,0 +1,6 @@
+name,email,phone,department,designation,salary,joiningDate,status,role
+Aarav Kulkarni,aarav.kulkarni@ems.com,+919810000101,Engineering,Software Engineer,98000,2023-08-14,ACTIVE,EMPLOYEE
+Diya Chatterjee,diya.chatterjee@ems.com,+919810000102,Engineering,QA Engineer,82000,2023-09-01,ACTIVE,EMPLOYEE
+Vihaan Gupta,vihaan.gupta@ems.com,+919810000103,Sales,Account Executive,90000,2023-10-16,ACTIVE,EMPLOYEE
+Anika Banerjee,anika.banerjee@ems.com,+919810000104,Marketing,SEO Specialist,72000,2024-01-08,ACTIVE,EMPLOYEE
+Reyansh Pillai,reyansh.pillai@ems.com,+919810000105,Finance,Financial Analyst,88000,2024-02-19,ACTIVE,EMPLOYEE
